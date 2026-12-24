@@ -199,26 +199,56 @@
 
 </div>
 
+
 <section class="music-section" id="musica">
     <div class="music-heading">
         <p class="subtitle">NUESTRA PEQUEÑA BANDA SONORA</p>
         <h2>Canciones para acompañarte</h2>
         <p>
-            Algunas canciones guardan recuerdos.
-            Otras simplemente hacen más bonito el momento.
+            Cada canción guarda algo especial.
+            Elige una y deja que acompañe este momento.
         </p>
     </div>
 
-    <div class="music-player">
-        <iframe
-            src="https://www.youtube.com/embed/videoseries?list=PLEZ9VjJxpRTipyUJXJtARGJkpW4UmntEa"
-            title="Nuestra playlist"
-            allow="autoplay; encrypted-media; picture-in-picture"
-            referrerpolicy="strict-origin"
-            allowfullscreen>
-        </iframe>
+    <div class="album-player">
+        <div class="album-cover">
+            <div class="cover-art">
+                <span>♡</span>
+                <p>PARA ABI</p>
+                <small>Una colección de canciones</small>
+            </div>
+
+            <div class="now-playing">
+                <p>REPRODUCIENDO</p>
+                <h3 id="currentSong">Treasure</h3>
+                <span id="currentArtist">Bruno Mars</span>
+            </div>
+
+            <div class="youtube-player">
+                <iframe
+                    id="youtubePlayer"
+                    src="https://www.youtube.com/embed/VAWNLYGORew?enablejsapi=1"
+                    title="Reproductor musical para Abi"
+                    allow="autoplay; encrypted-media; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+        <div class="song-list">
+            <div class="song-list-heading">
+                <div>
+                    <p class="subtitle">EL ÁLBUM</p>
+                    <h3>Nuestras canciones</h3>
+                </div>
+                <span>12 canciones</span>
+            </div>
+
+            <div id="songList"></div>
+        </div>
     </div>
 </section>
+
 
 <!-- SECCIÓN DE LA CARTA -->
 <section class="letter-section" id="carta">

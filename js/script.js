@@ -142,3 +142,112 @@ document.addEventListener("keydown", (event) => {
     }
 });
 
+
+// ===== ÁLBUM MUSICAL PARA ABI =====
+
+const songs = [
+    {
+        title: "Treasure",
+        artist: "Bruno Mars",
+        id: "VAWNLYGORew"
+    },
+    {
+        title: "Die For You",
+        artist: "The Weeknd",
+        id: "SvizVoNjv7A"
+    },
+    {
+        title: "I Feel It Coming",
+        artist: "The Weeknd ft. Daft Punk",
+        id: "q62d2-Ctz7g"
+    },
+    {
+        title: "Seguro Te Pierdo",
+        artist: "Serge y KID FLEX",
+        id: "PijtKKDElFw"
+    },
+    {
+        title: "Por Ti",
+        artist: "3AM",
+        id: "tKzIltxndOs"
+    },
+    {
+        title: "Baby Queen",
+        artist: "Gorillaz",
+        id: "jJe7EeE9SD0"
+    },
+    {
+        title: "Smell Like Cherry",
+        artist: "Alex Vas",
+        id: "xZ8F5OAMcaM"
+    },
+    {
+        title: "Angel",
+        artist: "Damiano David",
+        id: "2NLep_N-J8M"
+    },
+    {
+        title: "Too Sweet",
+        artist: "Hozier",
+        id: "CIuyuK349Lw"
+    },
+    {
+        title: "The First Time",
+        artist: "Damiano David",
+        id: "W_4u-ewcvSA"
+    },
+    {
+        title: "Birds",
+        artist: "Imagine Dragons",
+        id: "bNS2NmBQ4Gc"
+    },
+    {
+        title: "Circles",
+        artist: "Post Malone",
+        id: "sD9UX5_GiUc"
+    }
+];
+
+const songList = document.getElementById("songList");
+const youtubePlayer = document.getElementById("youtubePlayer");
+const currentSong = document.getElementById("currentSong");
+const currentArtist = document.getElementById("currentArtist");
+
+function loadSong(index) {
+    const song = songs[index];
+
+    youtubePlayer.src =
+        `https://www.youtube.com/embed/${song.id}?autoplay=1&controls=1`;
+
+    currentSong.textContent = song.title;
+    currentArtist.textContent = song.artist;
+
+    document.querySelectorAll(".song-item").forEach((item, i) => {
+        item.classList.toggle("active", i === index);
+    });
+}
+
+songs.forEach((song, index) => {
+    const button = document.createElement("button");
+
+    button.className = "song-item";
+    button.type = "button";
+
+    button.innerHTML = `
+        <span class="song-number">${String(index + 1).padStart(2, "0")}</span>
+        <span class="song-info">
+            <strong>${song.title}</strong>
+            <small>${song.artist}</small>
+        </span>
+    `;
+
+    button.addEventListener("click", () => loadSong(index));
+
+    songList.appendChild(button);
+});
+
+// Mostrar la primera canción sin reproducirla automáticamente.
+currentSong.textContent = songs[0].title;
+currentArtist.textContent = songs[0].artist;
+
+document.querySelector(".song-item")?.classList.add("active");

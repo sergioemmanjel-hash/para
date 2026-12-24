@@ -1532,7 +1532,8 @@ body {
     }
 }
 
-/* ===== SECCIÓN MUSICAL ===== */
+
+/* ===== ÁLBUM MUSICAL PARA ABI ===== */
 
 .music-section {
     padding: 100px 20px;
@@ -1542,7 +1543,7 @@ body {
 
 .music-heading {
     max-width: 650px;
-    margin: 0 auto 40px;
+    margin: 0 auto 45px;
 }
 
 .music-heading h2 {
@@ -1556,36 +1557,177 @@ body {
     line-height: 1.8;
 }
 
-.music-player {
+.album-player {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 30px;
     width: 100%;
-    max-width: 650px;
+    max-width: 950px;
     margin: 0 auto;
-    padding: 12px;
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(198, 167, 107, 0.35);
-    border-radius: 18px;
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
-    overflow: hidden;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(198, 167, 107, 0.3);
+    border-radius: 20px;
+    text-align: left;
 }
 
-.music-player iframe {
-    display: block;
+.album-cover {
+    min-width: 0;
+}
+
+.cover-art {
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background:
+        radial-gradient(circle at 50% 40%, #526078, transparent 55%),
+        linear-gradient(145deg, #26364c, #111827 70%);
+    border: 1px solid rgba(198, 167, 107, 0.4);
+    border-radius: 15px;
+    color: #f3eadb;
+}
+
+.cover-art span {
+    color: #d6b978;
+    font-size: 3.5rem;
+}
+
+.cover-art p {
+    margin: 15px 0 5px;
+    letter-spacing: 5px;
+    font-size: 1.1rem;
+}
+
+.cover-art small {
+    color: #c0bdba;
+    letter-spacing: 1px;
+}
+
+.now-playing {
+    padding: 20px 5px 12px;
+    color: #f3eadb;
+}
+
+.now-playing p {
+    color: #c6a76b;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+}
+
+.now-playing h3 {
+    margin: 8px 0 4px;
+    font-size: 1.4rem;
+}
+
+.now-playing span {
+    color: #b9c0cc;
+    font-size: 0.9rem;
+}
+
+.youtube-player iframe {
     width: 100%;
-    height: 380px;
-    border: none;
-    border-radius: 12px;
+    height: 90px;
+    border: 0;
+    border-radius: 10px;
 }
 
-@media (max-width: 600px) {
+.song-list {
+    min-width: 0;
+}
+
+.song-list-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.song-list-heading h3 {
+    color: #f3eadb;
+    margin: 8px 0;
+    font-size: 1.4rem;
+}
+
+.song-list-heading > span {
+    color: #b9c0cc;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+#songList {
+    max-height: 440px;
+    overflow-y: auto;
+    padding-right: 6px;
+}
+
+.song-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    padding: 12px 10px;
+    border: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    background: transparent;
+    color: #f3eadb;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.song-item:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.song-item.active {
+    background: rgba(198, 167, 107, 0.13);
+}
+
+.song-number {
+    color: #c6a76b;
+    font-size: 0.85rem;
+    min-width: 20px;
+}
+
+.song-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.song-info strong {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.song-info small {
+    color: #aeb7c5;
+    font-size: 0.78rem;
+}
+
+@media (max-width: 700px) {
     .music-section {
         padding: 70px 16px;
+    }
+
+    .album-player {
+        grid-template-columns: 1fr;
+        padding: 16px;
+    }
+
+    .cover-art {
+        min-height: 220px;
     }
 
     .music-heading h2 {
         font-size: 1.8rem;
     }
 
-    .music-player iframe {
-        height: 300px;
+    #songList {
+        max-height: 350px;
     }
 }
