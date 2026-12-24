@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <title>Para Mi Amorcito Abi</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header class="hero">
+
+        <nav class="navbar">
+            <span class="logo">A.</span>
+            <span class="nav-text">Un lugar que espero te guste mor</span>
+        </nav>
+
+        <main class="hero-content">
+
+            <p class="subtitle">
+                UN PEQUEÑO UNIVERSO
+            </p>
+
+            <h1>
+                Para ti mi amor
+            </h1>
+
+            <p class="description">
+                Hay pequeños detalles que merecen
+                un lugar especial.
+            </p>
+
+           <button class="explore-button"
+            onclick="document.getElementById('jardin').scrollIntoView({behavior:'smooth'})">
+            Explorar este lugar
+            </button>
+
+        </main>
+
+        <div class="hero-footer">
+            HECHO CON CARIÑO
+        </div>
+
+    </header>
+
+<!-- =========================
+     JARDÍN SECRETO
+========================= -->
+
+<section class="garden-section" id="jardin">
+
+    <div class="garden-heading">
+        <p class="garden-subtitle">UN LUGAR PARA DESCUBRIR</p>
+        <h2>Mi pequeño jardín</h2>
+        <p class="garden-description">
+            Algunas flores guardan pequeños secretos.
+            Acércate y descubre lo que esconden.
+        </p>
+    </div>
+
+    <div class="garden-scene">
+
+        <!-- Luna -->
+
+        <div class="moon"></div>
+
+        <!-- Estrellas -->
+
+        <div class="garden-stars">
+            <span>✦</span>
+            <span>·</span>
+            <span>✧</span>
+            <span>·</span>
+            <span>✦</span>
+            <span>·</span>
+            <span>✧</span>
+        </div>
+
+        <!-- Luciérnagas -->
+
+        <div class="fireflies">
+            <i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i>
+        </div>
+
+        <!-- Camino -->
+
+        <div class="garden-path"></div>
+
+        <!-- Flores interactivas -->
+
+        <button class="flower-spot flower-one"
+            data-message="ESCRIBE_AQUI_TU_MENSAJE_1"
+            aria-label="Descubrir primera flor">
+
+            <img
+                src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=350&q=75"
+                alt="Girasol"
+                loading="lazy"
+            >
+
+            <span>Una flor para ti</span>
+        </button>
+
+        <button class="flower-spot flower-two"
+            data-message="ESCRIBE_AQUI_TU_MENSAJE_2"
+            aria-label="Descubrir segunda flor">
+
+            <img
+                src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=350&q=75"
+                alt="Flores de colores"
+                loading="lazy"
+            >
+
+            <span>Un pequeño secreto</span>
+        </button>
+
+        <button class="flower-spot flower-three"
+            data-message="ESCRIBE_AQUI_TU_MENSAJE_3"
+            aria-label="Descubrir tercera flor">
+
+            <img
+                src="https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?auto=format&fit=crop&w=350&q=75"
+                alt="Flores iluminadas"
+                loading="lazy"
+            >
+
+            <span>Algo especial</span>
+        </button>
+
+        <button class="flower-spot flower-four"
+            data-message="ESCRIBE_AQUI_TU_MENSAJE_4"
+            aria-label="Descubrir cuarta flor">
+
+            <img
+                src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=350&q=75"
+                alt="Plantas y naturaleza"
+                loading="lazy"
+            >
+
+            <span>Para recordar</span>
+        </button>
+
+        <div class="scene-caption">
+            UN PEQUEÑO RINCÓN DEL UNIVERSO
+        </div>
+
+    </div>
+
+    <p class="garden-footer">
+        No todas las sorpresas se encuentran a simple vista.
+    </p>
+
+</section>
+
+
+<!-- =========================
+     VENTANA DE SORPRESAS
+========================= -->
+
+<div class="surprise-overlay" id="surpriseOverlay" hidden>
+
+    <div class="surprise-modal"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="surpriseTitle">
+
+        <button class="surprise-close"
+                id="closeSurprise"
+                aria-label="Cerrar sorpresa">
+            &times;
+        </button>
+
+        <p class="surprise-subtitle">
+            UN PEQUEÑO DETALLE PARA TI
+        </p>
+
+        <h2 id="surpriseTitle">
+            Una sorpresa especial
+        </h2>
+
+        <div class="surprise-divider"></div>
+
+        <p class="surprise-message" id="surpriseMessage">
+            Aquí aparecerá tu mensaje.
+        </p>
+
+        <p class="surprise-signature">
+            Con cariño.
+        </p>
+
+    </div>
+
+</div>
+
+<section class="music-section" id="musica">
+    <div class="music-heading">
+        <p class="subtitle">NUESTRA PEQUEÑA BANDA SONORA</p>
+        <h2>Canciones para acompañarte</h2>
+        <p>
+            Algunas canciones guardan recuerdos.
+            Otras simplemente hacen más bonito el momento.
+        </p>
+    </div>
+
+    <div class="music-player">
+        <iframe
+            src="https://www.youtube.com/embed/videoseries?list=PLEZ9VjJxpRTipyUJXJtARGJkpW4UmntEa"
+            title="Nuestra playlist"
+            allow="autoplay; encrypted-media; picture-in-picture"
+            referrerpolicy="strict-origin"
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+<!-- SECCIÓN DE LA CARTA -->
+<section class="letter-section" id="carta">
+
+    <div class="letter-heading">
+        <p class="subtitle">ALGO QUE QUIERO DECIRTE</p>
+        <h2>Unas palabras para ti</h2>
+        <p>Hay cosas que merecen escribirse con calma.</p>
+    </div>
+
+    <div class="letter-container">
+
+        <button class="envelope" id="openLetter" aria-label="Abrir mi carta">
+            <div class="envelope-back"></div>
+            <div class="letter-paper">
+                <span>Para Abi</span>
+                <p>Con mucho cariño...</p>
+            </div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-heart">♡</div>
+        </button>
+
+        <p class="envelope-hint">Pulsa el sobre para abrirlo</p>
+
+    </div>
+
+</section>
+
+
+<!-- CARTA COMPLETA -->
+<div class="full-letter-overlay" id="fullLetterOverlay" hidden>
+
+    <article class="full-letter">
+
+        <button class="letter-close" id="closeLetter"
+            aria-label="Cerrar carta">&times;</button>
+
+        <p class="full-letter-subtitle">ESCRITA CON TODO MI CARIÑO</p>
+
+        <h2>Para mi hermosa Abi</h2>
+
+        <div class="full-letter-divider"></div>
+
+        <div class="full-letter-content" id="fullLetterContent">
+        # Para mi hermosa Abi
+
+Mi amor:
+
+No sé exactamente por dónde empezar. Hay tantas cosas que quisiera decirte que, incluso antes de escribir la primera palabra, ya siento que me faltará espacio para explicarlas todas.
+
+A veces pienso en lo curioso que es el mundo. Entre tantas personas, tantos lugares, tantos caminos que pudieron cruzarse y tantas historias que pudieron comenzar, de alguna manera terminamos encontrándonos nosotros. No sé si fue casualidad, destino o simplemente una de esas cosas bonitas que suceden sin que podamos explicarlas. Lo que sí sé es que me alegra muchísimo que haya ocurrido.
+
+Me alegra haberte conocido. Me alegra haber podido acercarme a ti, descubrir poco a poco tu manera de ser y encontrar tantas razones para sonreír cuando pienso en ti.
+
+Quizá nunca te he explicado completamente lo que significas para mí. A veces te digo que te amo, que eres hermosa o que te extraño, pero siento que esas palabras, aunque sinceras, no alcanzan a contener todo lo que quisiera transmitirte. Por eso quiero escribirte esto. No porque espere que una carta pueda explicarlo absolutamente todo, sino porque me gustaría que pudieras conocer un poquito más de lo que pasa por mi corazón cuando se trata de ti.
+
+Quiero empezar diciéndote que eres preciosa.
+
+Amo tu cabello, la manera en que enmarca tu rostro, tu sonrisa y esos ojitos color café que tanto me gustan. Me encanta tu voz, tus manitas y esos pequeños detalles tuyos que quizá para ti sean completamente normales, pero que para mí tienen algo especial.
+
+Me gusta imaginar tu expresión cuando algo te sorprende, cuando te ríes, cuando estás emocionada por contarme algo o cuando simplemente estás siendo tú. Hay cosas de ti que podría describir durante muchísimo tiempo, y aun así probablemente terminaría olvidando mencionar alguna que también me encanta.
+
+Pero quiero que entiendas algo: si me preguntaras qué es lo que más amo de ti, no podría limitarme a hablar de tu apariencia.
+
+Porque detrás de esos ojitos hay una persona con pensamientos, sentimientos, sueños, preocupaciones y una manera propia de mirar el mundo. Detrás de esa sonrisa existe alguien que tiene días buenos y días complicados, que puede equivocarse, que puede sentirse insegura y que no siempre tiene que saber qué hacer.
+
+Y yo quiero a esa persona.
+
+Quiero conocerte en todas tus versiones. La que está feliz, la que está cansada, la que tiene muchísimas cosas que contar y también la que no encuentra palabras. La que se siente segura de sí misma y la que necesita un poquito de paciencia para volver a reconocer lo valiosa que es.
+
+No tienes que ser perfecta conmigo, mi niña. No tienes que ocultar tus defectos ni fingir que siempre estás bien. Yo tampoco soy perfecto y sé que tengo muchas cosas que aprender y mejorar. No quiero que sientas que tienes que convertirte en alguien diferente para merecer cariño.
+
+Me gustaría que pudieras mirarte con un poquito de la ternura con la que yo te miro. Que no reduzcas tu valor a tu apariencia, a tus inseguridades o a los días en los que no te sientes suficiente.
+
+Eres mucho más que eso.
+
+Me gusta tu forma de ser, tus ocurrencias, tus gustos, tus pequeñas manías y todas esas particularidades que te hacen diferente a cualquier otra persona. Me gusta descubrir cosas nuevas de ti, incluso aquellas que parecen insignificantes. Porque conocerte no es solamente aprender datos sobre alguien; también es descubrir las pequeñas cosas que hacen que una persona sea ella misma.
+
+Y me gusta que seas tú.
+
+Me gusta hablar contigo. Me gusta cuando una conversación que parecía durar unos minutos termina alargándose muchísimo más. Me gusta cuando compartimos cualquier tontería, cuando nos reímos de algo que probablemente nadie más entendería y cuando podemos hablar de cosas importantes sin sentir que tenemos que apresurarnos.
+
+A veces no necesitamos hacer algo extraordinario para que un momento sea especial. Basta con estar juntos, escucharnos y compartir un poquito de nuestro día.
+
+Creo que esa es una de las cosas más bonitas que he aprendido al conocerte: no siempre necesitamos grandes acontecimientos para encontrar felicidad. Algunas veces está en un mensaje inesperado, en una conversación sencilla, en una risa compartida o en esos pequeños instantes que pasan casi desapercibidos mientras suceden.
+
+Y, sin embargo, cuando los recuerdo, me doy cuenta de cuánto significaron para mí.
+
+Me gustaría seguir descubriendo tus gustos, escuchar las historias que todavía no me has contado y conocer todas esas cosas que forman parte de tu mundo. Quiero saber qué te emociona, qué te hace ilusión, qué sueños tienes y qué cosas te gustaría conseguir algún día.
+
+También quiero escucharte cuando algo te preocupe. No siempre voy a tener una respuesta para todo, ni pretendo solucionar cada problema que aparezca en tu camino. Pero sí quiero poder escucharte, acompañarte cuando lo necesites y recordarte que no tienes que fingir estar bien para hablar conmigo.
+
+No quiero que sientas que tienes que hacerte pequeña para que yo pueda sentirme importante. Quiero verte crecer, cumplir tus metas, descubrir nuevas cosas y convertirte en la persona que deseas ser.
+
+Quiero que tengas tus propios sueños, tus propios espacios, tus amistades y experiencias. Quiero que vivas, que aprendas, que te equivoques y que encuentres muchas razones para sentirte orgullosa de ti misma.
+
+Y si algún día puedo acompañarte en alguno de esos momentos, será algo que agradeceré muchísimo.
+
+No quiero que pienses que eres responsable de mi felicidad ni que tienes que cargar con mis preocupaciones. Me gusta compartir mi vida contigo, pero también sé que cada uno tiene que aprender a cuidar de sí mismo. Quiero que podamos apoyarnos sin dejar de ser nosotros mismos, que podamos crecer individualmente y que, cuando nuestros caminos coincidan, tengamos todavía muchas cosas bonitas que compartir.
+
+Hay algo que también quisiera decirte sobre el tiempo.
+
+Me gustaría que pudiéramos tener más momentos juntos. Que no existieran tantas circunstancias que nos obligaran a estar lejos, que pudiéramos compartir una tarde sin preocuparnos por cuándo tendremos que despedirnos y que los abrazos no tuvieran que terminar tan pronto.
+
+Te extraño. Extraño poder tenerte cerca y compartir contigo esas pequeñas cosas que parecen tan sencillas hasta que dejan de estar a nuestro alcance.
+
+Pero no quiero que estas palabras se conviertan únicamente en tristeza. No quiero que, al leerlas, sientas que todo lo bonito pertenece solamente al pasado.
+
+Sé que ahora nuestras circunstancias son diferentes. Sé que tenemos caminos que recorrer, cosas que resolver y tiempo que todavía debe pasar. No puedo decirte exactamente qué sucederá en cada uno de esos años, ni prometerte que todo será sencillo. La vida cambia, nosotros cambiamos y hay muchas cosas que no podemos controlar.
+
+Pero sí puedo decirte que me hace ilusión pensar en la posibilidad de volver a encontrarnos.
+
+Imagino ese momento en el que podamos volver a estar frente a frente, mirarnos y sonreír. Quizá al principio no sepamos muy bien qué decir, quizá nos pongamos nerviosos o terminemos riéndonos por cualquier tontería. No lo sé. Pero me gusta imaginarlo.
+
+Me gustaría que, cuando llegue ese momento, podamos contarnos todo lo que vivimos durante este tiempo. Hablar de nuestros aprendizajes, de las cosas que conseguimos, de las dificultades que superamos y de todas esas pequeñas historias que todavía no conocemos el uno del otro.
+
+No quiero que esperes dejando tu vida en pausa. Tampoco quisiera que sintieras que tienes que demostrarme algo soportando la distancia. Quiero que ambos podamos seguir adelante, cumplir nuestros sueños y cuidar de nosotros mismos.
+
+Y si la vida nos permite volver a elegirnos, me gustaría que pudiéramos hacerlo desde todo lo que hayamos aprendido, con más madurez, paciencia y ganas de construir algo bonito.
+
+Porque todavía hay muchas cosas que quisiera compartir contigo.
+
+Quisiera volver a caminar a tu lado, tomar tus manitas entre las mías y escuchar tu voz mientras me cuentas cualquier cosa. Quisiera volver a compartir una comida, reírnos por alguna tontería y tener esos momentos en los que no hace falta decir demasiado porque simplemente estamos disfrutando de nuestra compañía.
+
+Quisiera conocer nuevas versiones de ti y permitirte conocer también las mías.
+
+Y aunque no sé cuántas cosas cambiarán antes de que podamos volver a encontrarnos, hay algo que espero que nunca olvides: no necesitas ser exactamente la misma persona que eres hoy para seguir siendo alguien a quien quiero conocer.
+
+Puedes cambiar tu cabello, tus gustos, tus planes, tus ideas y hasta la manera en que ves el mundo. Puedes descubrir nuevas pasiones y convertirte en alguien que todavía no imaginas. No tienes que conservar una versión de ti para cumplir con mis expectativas.
+
+Me gustaría conocerte en cada etapa, no pedirte que te quedes congelada en una imagen que tengo de ti.
+
+Porque no estoy enamorado de una fotografía ni de una versión perfecta de alguien. Estoy enamorado de una persona real, con una historia propia y un futuro que todavía tiene muchísimas páginas por escribir.
+
+Y me gustaría que nunca sintieras que tienes que ganarte mi cariño siendo alguien diferente.
+
+Si alguna vez dudas de lo hermosa que eres, quisiera que recordaras que tu belleza no termina en lo que puedes ver frente a un espejo. Está también en tu manera de expresarte, en tus ocurrencias, en tus gestos, en tus pequeños detalles y en todas esas cosas que quizá ni siquiera notas de ti misma.
+
+Pero, sobre todo, quisiera que aprendieras a reconocer tu valor incluso en los días en los que nadie te lo recuerda.
+
+No tienes que esperar a que alguien te diga que eres importante para saberlo.
+
+Eres una persona que merece cariño, respeto, tranquilidad y oportunidades para ser feliz. Mereces que te escuchen, que tomen en cuenta tus sentimientos y que puedas expresarte sin miedo a dejar de ser querida por no pensar igual que alguien más.
+
+Y yo espero poder tratarte siempre con esa consideración. Sé que amar también significa aprender a escuchar, reconocer los propios errores, pedir perdón cuando corresponde y respetar los sentimientos de la otra persona.
+
+No quiero que nuestro cariño exista solamente en palabras bonitas. Me gustaría que también pudiera notarse en nuestras acciones, en la paciencia que tengamos, en la confianza que construyamos y en la manera en que nos tratemos incluso cuando las cosas no sean fáciles.
+
+Porque para mí el amor no consiste en encontrar a alguien que nunca se equivoque. Consiste también en aprender a comprenderse, comunicarse y construir algo en lo que ambos puedan sentirse queridos y respetados.
+
+Y si alguna vez no encuentro las palabras correctas, espero tener la humildad de escucharte y aprender.
+
+Quiero agradecerte por muchas cosas.
+
+Gracias por dejarme conocerte. Gracias por las conversaciones, por las risas, por los mensajes y por cada pequeño momento que compartimos. Gracias por las veces que me hiciste sonreír sin siquiera saberlo y por todas esas ocasiones en las que hablar contigo hizo que un día normal se sintiera un poquito más bonito.
+
+Gracias por compartir conmigo partes de tu mundo que no cualquiera tiene la oportunidad de conocer.
+
+No sé si alguna vez te he explicado lo mucho que valoro esos momentos. Quizá algunos parecían completamente normales mientras sucedían, pero con el tiempo comprendí que precisamente ahí estaba gran parte de su belleza.
+
+No necesitábamos hacer algo extraordinario. Éramos nosotros compartiendo un pedacito de nuestras vidas.
+
+Y eso es algo que agradezco muchísimo.
+
+Si pudiera volver a vivir algunos de esos instantes, seguramente lo haría. No porque quisiera cambiar nuestra historia ni porque crea que todo tuvo que ser perfecto, sino porque hay momentos que simplemente me gustaría experimentar otra vez.
+
+Volver a escuchar una risa, volver a leer un mensaje, volver a compartir una conversación y volver a sentir esa tranquilidad que aparece cuando estoy contigo.
+
+A veces quisiera pedirle al tiempo que fuera un poquito más amable con nosotros. Que nos regalara algunos minutos adicionales, que las despedidas duraran menos y que los encuentros pudieran extenderse un poquito más.
+
+Pero también he aprendido que no necesito que un momento dure para siempre para agradecer que haya existido.
+
+Y si algo deseo es que tú también puedas recordar lo bonito sin sentirte obligada a vivir mirando hacia atrás. Que puedas sonreír al recordar nuestras experiencias y continuar construyendo tu propia historia.
+
+Quiero que seas feliz, mi niña. Incluso en los días en los que yo no pueda estar cerca para verte sonreír. Quiero que encuentres motivos para emocionarte, que cumplas aquello que te propongas y que nunca dejes de descubrir cosas nuevas.
+
+Y, si algún día necesitas recordar cuánto significas para mí, espero que puedas volver a estas palabras y encontrar un poquito de todo el cariño que intenté poner en ellas.
+
+Quizá algunas frases no sean suficientes. Quizá haya ideas que ni siquiera conseguí expresar como quería. Pero cada una de estas palabras nació de un sentimiento sincero.
+
+No escribí todo esto porque espere que me respondas con otras tantas páginas. No quiero que sientas que tienes que corresponderme con un texto igual de largo ni que debes encontrar una manera especial de demostrarme algo.
+
+Quería regalarte estas palabras porque mereces saber lo mucho que te aprecio y porque hay sentimientos que me gustaría que pudieras conocer más allá de un simple mensaje.
+
+Te amo, Abi.
+
+Amo tu cabello, tus ojitos color café, tu sonrisa, tus manitas y tu voz. Amo tus ocurrencias, tus virtudes, tus pequeñas manías y todas esas particularidades que te hacen ser tú.
+
+Amo los momentos que compartimos y también la posibilidad de todos aquellos que todavía podríamos vivir.
+
+Te amo cuando puedo verte y cuando solamente puedo pensarte. Te amo cuando tenemos muchísimo de qué hablar y cuando no encontramos nada que decir. Te amo en los recuerdos que guardo con cariño y en la ilusión de volver a crear otros contigo.
+
+Y si tuviera que explicarlo de una manera sencilla, diría que no se trata solamente de lo que haces por mí, de cómo me haces sentir o de lo hermosa que eres.
+
+Se trata de ti.
+
+De la persona que eres, de la que estás descubriendo ser y de todas las cosas que todavía no conozco de tu mundo.
+
+Me alegra que hayas llegado a mi vida. Me alegra haber podido quererte y me alegra que, entre tantas personas, nuestros caminos se hayan encontrado.
+
+No sé cuántas páginas podría escribir intentando explicarte todo esto. Probablemente siempre encontraría algo más que quisiera decirte, algún detalle que quisiera mencionar o algún recuerdo que quisiera compartir contigo.
+
+Pero creo que, después de tantas palabras, hay algo que resume bastante bien todo lo que he intentado expresarte:
+
+Te amo por ser tú, mi niña.
+
+Y si todavía pudiera pedirle algo al tiempo, pediría una noche más contigo.
+
+Una noche en la que no tuviéramos que preocuparnos por la distancia, por cuánto falta para volver a encontrarnos ni por todo aquello que todavía tenemos que esperar.
+
+Una noche para tenerte cerquita, tomar tus manitas entre las mías, escuchar tu voz, mirarte a los ojos y disfrutar de tu compañía sin pensar en cuándo terminará.
+
+No te pediría que el tiempo se detuviera para siempre. Solamente quisiera que, por una vez, nos regalara un poquito más de tiempo juntos.
+
+Poder abrazarte, hacerte reír, escucharte hablar de cualquier cosa y guardar cada pequeño instante en mi memoria.
+
+Porque todavía tengo muchas cosas que quisiera vivir contigo, muchos abrazos que quisiera darte y muchas noches en las que me gustaría quedarme a tu lado.
+
+Así que, Abigail Gonzalez Perez, ¿me regalarías una noche más contigo?
+
+No como una despedida, sino como un pequeño adelanto de todos esos momentos que todavía sueño con compartir a tu lado.
+
+Te amo, mi niña hermosa.
+
+Y ojalá que, cuando llegue el día en que podamos volver a estar juntos, podamos mirarnos, sonreír y sentir que todo este tiempo de espera también nos llevó hasta algo bonito.
+
+Qué suerte la mía de haberte conocido.
+
+Qué suerte la mía de haber podido quererte.
+
+Y qué bonito que, entre todas las personas de este mundo, hayas sido tú.
+
+Con todo mi cariño,
+
+**Para mi hermosa Abi.** ❤️
+        </div>
+
+        <p class="full-letter-signature">Con todo mi cariño.</p>
+
+    </article>
+
+</div>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
