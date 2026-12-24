@@ -1,0 +1,1591 @@
+
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --night: #111a30;
+    --deep-night: #0a1020;
+    --gold: #d8b96c;
+    --white: #f8f6f0;
+    --soft-white: #c9cbd5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--deep-night);
+    color: var(--white);
+}
+
+
+/* =========================
+   PORTADA
+========================= */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            #263653 0%,
+            #151f37 45%,
+            #0a1020 100%
+        );
+}
+
+
+/* =========================
+   NAVEGACIÓN
+========================= */
+
+.navbar {
+    width: 100%;
+    padding: 30px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    color: var(--gold);
+    font-style: italic;
+}
+
+.nav-text {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--soft-white);
+}
+
+
+/* =========================
+   CONTENIDO PRINCIPAL
+========================= */
+
+.hero-content {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: var(--gold);
+
+    margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    font-size: clamp(48px, 9vw, 85px);
+    font-weight: normal;
+    color: var(--white);
+
+    margin-bottom: 20px;
+}
+
+.description {
+    max-width: 430px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--soft-white);
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   BOTÓN
+========================= */
+
+.explore-button {
+    padding: 15px 30px;
+
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+
+    background: transparent;
+    color: var(--gold);
+
+    font-size: 13px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.explore-button:hover {
+    background: var(--gold);
+    color: var(--deep-night);
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   PIE DE PORTADA
+========================= */
+
+.hero-footer {
+    padding: 25px;
+
+    text-align: center;
+
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+
+    color: #858b9b;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 25px 6%;
+    }
+
+    .nav-text {
+        font-size: 10px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================
+   CIELO ESTRELLADO
+========================= */
+
+.hero {
+    isolation: isolate;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(2px 2px at 10% 20%, #ffffff 98%, transparent),
+        radial-gradient(2px 2px at 25% 75%, #d8b96c 98%, transparent),
+        radial-gradient(3px 3px at 80% 25%, #ffffff 98%, transparent),
+        radial-gradient(2px 2px at 70% 65%, #d8b96c 98%, transparent),
+        radial-gradient(2px 2px at 90% 80%, #ffffff 98%, transparent),
+        radial-gradient(2px 2px at 45% 15%, #ffffff 98%, transparent),
+        radial-gradient(3px 3px at 15% 85%, #d8b96c 98%, transparent),
+        radial-gradient(2px 2px at 55% 90%, #ffffff 98%, transparent);
+
+    opacity: 0.7;
+}
+
+/* Brillo sutil */
+
+.hero-content h1 {
+    text-shadow: 0 0 25px #d8b96c33;
+}
+
+
+/* =========================
+   JARDÍN SECRETO
+========================= */
+
+.garden-section {
+    min-height: 100vh;
+    padding: 100px 8%;
+
+    background: #0e172a;
+    color: var(--white);
+}
+
+/* Encabezado */
+
+.garden-heading {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 55px;
+}
+
+.garden-subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    margin-bottom: 18px;
+}
+
+.garden-heading h2 {
+    font-size: clamp(35px, 5vw, 52px);
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.garden-description {
+    color: var(--soft-white);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Tarjetas */
+
+.garden-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.garden-card {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+
+    border: 1px solid #ffffff20;
+    border-radius: 12px;
+
+    background: #18243a;
+    padding: 0;
+
+    cursor: pointer;
+    text-align: left;
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.garden-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.garden-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.garden-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Oscurecer parte inferior */
+
+.garden-card::after {
+    content: "";
+
+    position: absolute;
+    inset: 40% 0 0;
+
+    background: linear-gradient(
+        transparent,
+        rgba(5, 10, 20, 0.9)
+    );
+}
+
+/* Texto de tarjetas */
+
+.card-info {
+    position: absolute;
+    bottom: 25px;
+    left: 22px;
+    z-index: 2;
+}
+
+.card-info span {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gold);
+}
+
+.card-info h3 {
+    font-size: 23px;
+    font-weight: normal;
+    margin-top: 9px;
+    color: white;
+}
+
+/* Pie */
+
+.garden-footer {
+    text-align: center;
+    margin-top: 55px;
+
+    font-size: 13px;
+    color: #929bad;
+}
+
+/* Adaptación a pantallas pequeñas */
+
+@media (max-width: 800px) {
+
+    .garden-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .garden-section {
+        padding: 75px 6%;
+    }
+
+    .garden-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .garden-card {
+        height: 300px;
+    }
+
+}
+
+
+/* =========================
+   JARDÍN NOCTURNO
+========================= */
+
+.garden-section {
+    padding: 90px 7%;
+    background: #0e172a;
+    color: var(--white);
+}
+
+.garden-heading {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 45px;
+}
+
+.garden-subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    margin-bottom: 18px;
+}
+
+.garden-heading h2 {
+    font-size: clamp(35px, 5vw, 52px);
+    font-weight: normal;
+    margin-bottom: 18px;
+    color: var(--white);
+}
+
+.garden-description {
+    color: var(--soft-white);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   ESCENARIO
+========================= */
+
+.garden-scene {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    width: 100%;
+    max-width: 1100px;
+    height: 620px;
+    margin: auto;
+
+    border: 1px solid #d8b96c44;
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(8, 15, 31, 0.25),
+            rgba(8, 15, 31, 0.65) 55%,
+            rgba(8, 15, 31, 0.95)
+        ),
+        url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=80")
+        center / cover;
+
+    box-shadow: 0 20px 55px #0005;
+}
+
+
+/* =========================
+   ESTRELLAS
+========================= */
+
+.garden-stars span {
+    position: absolute;
+    color: #f5e4b5;
+    font-size: 19px;
+    opacity: 0.8;
+}
+
+.garden-stars span:nth-child(1) {
+    top: 15%;
+    left: 15%;
+}
+
+.garden-stars span:nth-child(2) {
+    top: 25%;
+    left: 42%;
+}
+
+.garden-stars span:nth-child(3) {
+    top: 12%;
+    right: 35%;
+}
+
+.garden-stars span:nth-child(4) {
+    top: 38%;
+    right: 15%;
+}
+
+.garden-stars span:nth-child(5) {
+    top: 48%;
+    left: 8%;
+}
+
+.garden-stars span:nth-child(6) {
+    top: 9%;
+    left: 65%;
+}
+
+.garden-stars span:nth-child(7) {
+    top: 35%;
+    left: 75%;
+}
+
+
+/* =========================
+   CAMINO
+========================= */
+
+.garden-path {
+    position: absolute;
+    bottom: -100px;
+    left: 50%;
+
+    width: 270px;
+    height: 390px;
+
+    transform: translateX(-50%);
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #b8a17b33,
+            #d7c39b44,
+            #b8a17b33,
+            transparent
+        );
+
+    clip-path: polygon(
+        43% 0,
+        57% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+
+/* =========================
+   FLORES INTERACTIVAS
+========================= */
+
+.flower-spot {
+    position: absolute;
+    z-index: 2;
+
+    width: 150px;
+    padding: 9px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    border: 1px solid #d8b96c66;
+    border-radius: 100px 100px 16px 16px;
+
+    background: #101a2bd9;
+    color: white;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.flower-spot img {
+    width: 120px;
+    height: 120px;
+
+    object-fit: cover;
+    border-radius: 50%;
+
+    border: 2px solid #d8b96c99;
+}
+
+.flower-spot span {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+    padding-bottom: 7px;
+    color: #e9d7a9;
+}
+
+.flower-spot:hover {
+    transform: translateY(-10px) scale(1.04);
+
+    border-color: var(--gold);
+
+    box-shadow:
+        0 0 25px #d8b96c33;
+}
+
+/* Posiciones */
+
+.flower-one {
+    left: 12%;
+    bottom: 14%;
+}
+
+.flower-two {
+    left: 36%;
+    bottom: 35%;
+}
+
+.flower-three {
+    right: 12%;
+    bottom: 15%;
+}
+
+.flower-four {
+    right: 36%;
+    bottom: 40%;
+}
+
+
+/* =========================
+   LUCIÉRNAGAS
+========================= */
+
+.fireflies i {
+    position: absolute;
+    z-index: 1;
+
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+    background: #f8dc88;
+
+    box-shadow: 0 0 12px 3px #f8dc8866;
+
+    animation: firefly 4s ease-in-out infinite alternate;
+}
+
+.fireflies i:nth-child(1) {
+    top: 45%;
+    left: 20%;
+}
+
+.fireflies i:nth-child(2) {
+    top: 55%;
+    left: 70%;
+    animation-delay: 1s;
+}
+
+.fireflies i:nth-child(3) {
+    top: 30%;
+    left: 55%;
+    animation-delay: 2s;
+}
+
+.fireflies i:nth-child(4) {
+    top: 65%;
+    left: 40%;
+    animation-delay: 0.5s;
+}
+
+.fireflies i:nth-child(5) {
+    top: 50%;
+    right: 12%;
+    animation-delay: 1.5s;
+}
+
+.fireflies i:nth-child(6) {
+    top: 72%;
+    right: 30%;
+    animation-delay: 2.5s;
+}
+
+.fireflies i:nth-child(7) {
+    top: 28%;
+    left: 30%;
+    animation-delay: 3s;
+}
+
+.fireflies i:nth-child(8) {
+    top: 60%;
+    left: 10%;
+    animation-delay: 1.8s;
+}
+
+@keyframes firefly {
+    from {
+        transform: translate(0, 0);
+        opacity: 0.3;
+    }
+
+    to {
+        transform: translate(8px, -15px);
+        opacity: 1;
+    }
+}
+
+
+/* =========================
+   TEXTO DEL ESCENARIO
+========================= */
+
+.scene-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+
+    text-align: center;
+
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 4px;
+
+    color: #ffffff99;
+}
+
+.garden-footer {
+    text-align: center;
+    margin-top: 35px;
+
+    font-size: 13px;
+    color: #929bad;
+}
+
+
+/* =========================
+   ADAPTACIÓN MÓVIL
+========================= */
+
+@media (max-width: 700px) {
+
+    .garden-scene {
+        height: 700px;
+    }
+
+    .flower-spot {
+        width: 125px;
+    }
+
+    .flower-spot img {
+        width: 95px;
+        height: 95px;
+    }
+
+    .flower-one {
+        left: 5%;
+        bottom: 12%;
+    }
+
+    .flower-two {
+        left: 5%;
+        bottom: 48%;
+    }
+
+    .flower-three {
+        right: 5%;
+        bottom: 12%;
+    }
+
+    .flower-four {
+        right: 5%;
+        bottom: 48%;
+    }
+
+    .moon {
+        width: 65px;
+        height: 65px;
+        right: 12%;
+    }
+
+}
+
+
+
+/* =========================
+   FLORES Y TALLOS - SISTEMA NUEVO
+========================= */
+
+.flower-spot {
+    position: absolute;
+    z-index: 3;
+
+    width: 150px;
+    height: 360px;
+    bottom: 55px;
+
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: white;
+
+    display: block;
+    cursor: pointer;
+
+    isolation: isolate;
+}
+
+/* Cabeza de cada flor */
+
+.flower-spot img {
+    position: absolute;
+    top: var(--flower-top);
+    left: 15px;
+
+    width: 120px;
+    height: 120px;
+
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--gold);
+
+    box-shadow: 0 0 18px #d8b96c33;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Tallo: siempre termina en el mismo suelo */
+
+.flower-spot::before {
+    content: "";
+    position: absolute;
+
+    top: calc(var(--flower-top) + 120px);
+    left: 72px;
+
+    width: 5px;
+    height: calc(240px - var(--flower-top));
+
+    background: linear-gradient(
+        to bottom,
+        #829b62,
+        #526d40
+    );
+
+    border-radius: 10px;
+    z-index: 0;
+}
+
+/* Hoja del tallo */
+
+.flower-spot::after {
+    content: "";
+    position: absolute;
+
+    top: calc(var(--flower-top) + 185px);
+    left: 74px;
+
+    width: 35px;
+    height: 17px;
+
+    background: #718b52;
+    border-radius: 100% 0 100% 0;
+
+    transform: rotate(-20deg);
+    z-index: 1;
+}
+
+/* Etiquetas */
+
+.flower-spot span {
+    position: absolute;
+
+    top: calc(var(--flower-top) + 128px);
+    left: -5px;
+
+    width: 160px;
+    padding: 7px 5px;
+
+    border-radius: 15px;
+    background: #101a2b;
+
+    color: #e9d7a9;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-align: center;
+    white-space: nowrap;
+
+    z-index: 2;
+}
+
+/* Posiciones y alturas */
+
+.flower-one {
+    left: 5%;
+    --flower-top: 105px;
+}
+
+.flower-two {
+    left: 31%;
+    --flower-top: -25px;
+}
+
+.flower-three {
+    right: 5%;
+    --flower-top: 100px;
+}
+
+.flower-four {
+    right: 31%;
+    --flower-top: -55px;
+}
+
+/* Efecto al pasar el cursor */
+
+.flower-spot:hover img {
+    transform: scale(1.06);
+    box-shadow: 0 0 28px #d8b96c88;
+}
+
+/* Ajustes para móviles */
+
+@media (max-width: 700px) {
+
+    .garden-scene {
+        height: 700px;
+    }
+
+    .flower-spot {
+        width: 125px;
+        height: 360px;
+        bottom: 45px;
+    }
+
+    .flower-spot img {
+        left: 15px;
+        width: 95px;
+        height: 95px;
+    }
+
+    .flower-spot::before {
+        left: 62px;
+        top: calc(var(--flower-top) + 95px);
+        height: calc(265px - var(--flower-top));
+    }
+
+    .flower-spot::after {
+        top: calc(var(--flower-top) + 165px);
+        left: 64px;
+    }
+
+    .flower-spot span {
+        top: calc(var(--flower-top) + 105px);
+        left: -10px;
+        width: 145px;
+        font-size: 9px;
+    }
+
+    .flower-one {
+        left: 2%;
+        --flower-top: 105px;
+    }
+
+    .flower-two {
+        left: 2%;
+        --flower-top: -45px;
+    }
+
+    .flower-three {
+        right: 2%;
+        --flower-top: 105px;
+    }
+
+    .flower-four {
+        right: 2%;
+        --flower-top: -45px;
+    }
+}
+
+
+/* =========================
+   VENTANA DE SORPRESAS
+========================= */
+
+.surprise-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: rgba(3, 7, 17, 0.82);
+    backdrop-filter: blur(5px);
+
+    animation: overlay-appear 0.3s ease;
+}
+
+/* Ocultar completamente cuando está cerrada */
+
+.surprise-overlay[hidden] {
+    display: none;
+}
+
+/* Tarjeta principal */
+
+.surprise-modal {
+    position: relative;
+
+    width: 100%;
+    max-width: 480px;
+
+    padding: 55px 40px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #263653,
+            #111a30 75%
+        );
+
+    border: 1px solid #d8b96c88;
+    border-radius: 18px;
+
+    box-shadow:
+        0 20px 70px #0009,
+        0 0 30px #d8b96c18;
+
+    animation: modal-appear 0.4s ease;
+}
+
+/* Botón cerrar */
+
+.surprise-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+
+    width: 35px;
+    height: 35px;
+
+    border: 1px solid #d8b96c55;
+    border-radius: 50%;
+
+    background: transparent;
+    color: var(--gold);
+
+    font-size: 24px;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.surprise-close:hover {
+    background: var(--gold);
+    color: var(--deep-night);
+}
+
+/* Texto superior */
+
+.surprise-subtitle {
+    margin-bottom: 20px;
+
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 4px;
+
+    color: var(--gold);
+}
+
+/* Título */
+
+.surprise-modal h2 {
+    font-size: clamp(25px, 5vw, 34px);
+    font-weight: normal;
+    color: var(--white);
+}
+
+/* Separador dorado */
+
+.surprise-divider {
+    width: 55px;
+    height: 1px;
+
+    margin: 25px auto;
+
+    background: var(--gold);
+}
+
+/* Mensaje */
+
+.surprise-message {
+    color: var(--soft-white);
+
+    font-size: 16px;
+    line-height: 1.9;
+
+    white-space: pre-line;
+}
+
+/* Firma */
+
+.surprise-signature {
+    margin-top: 30px;
+
+    color: var(--gold);
+    font-style: italic;
+    font-size: 16px;
+}
+
+/* Animaciones ligeras */
+
+@keyframes overlay-appear {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes modal-appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Adaptación móvil */
+
+@media (max-width: 500px) {
+
+    .surprise-modal {
+        padding: 50px 25px;
+    }
+
+    .surprise-message {
+        font-size: 15px;
+    }
+
+}
+
+
+
+/* =========================
+   MOVIMIENTO DE LAS FLORES
+========================= */
+
+/* Movimiento suave de las flores */
+
+.flower-spot img {
+    transform-origin: 50% 90%;
+    animation: flower-sway 4s ease-in-out infinite;
+}
+
+/* Cada flor tiene un ritmo ligeramente diferente */
+
+.flower-two img {
+    animation-delay: 0.8s;
+}
+
+.flower-three img {
+    animation-delay: 1.5s;
+}
+
+.flower-four img {
+    animation-delay: 0.4s;
+}
+
+@keyframes flower-sway {
+    0%, 100% {
+        transform: rotate(-2deg);
+    }
+
+    50% {
+        transform: rotate(2deg);
+    }
+}
+
+/* Evitar que el hover pierda su efecto */
+
+.flower-spot:hover img {
+    animation-play-state: paused;
+    transform: scale(1.06);
+}
+
+
+/* =========================
+   LUCIÉRNAGAS EN MOVIMIENTO
+========================= */
+
+.fireflies i {
+    animation: firefly-drift 5s ease-in-out infinite alternate;
+}
+
+.fireflies i:nth-child(2) {
+    animation-delay: 1s;
+}
+
+.fireflies i:nth-child(3) {
+    animation-delay: 2s;
+}
+
+.fireflies i:nth-child(4) {
+    animation-delay: 0.7s;
+}
+
+.fireflies i:nth-child(5) {
+    animation-delay: 1.8s;
+}
+
+.fireflies i:nth-child(6) {
+    animation-delay: 2.5s;
+}
+
+.fireflies i:nth-child(7) {
+    animation-delay: 1.3s;
+}
+
+.fireflies i:nth-child(8) {
+    animation-delay: 3s;
+}
+
+@keyframes firefly-drift {
+    0% {
+        transform: translate(0, 0);
+        opacity: 0.25;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(12px, -20px);
+        opacity: 0.4;
+    }
+}
+
+
+/* =========================
+   SECCION DE LA CARTA
+========================= */
+
+.letter-section {
+    min-height: 650px;
+    padding: 100px 20px;
+    background:
+        radial-gradient(ellipse at center, #1b2944 0%, #101a30 65%, #0a1020 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.letter-heading {
+    text-align: center;
+    margin-bottom: 75px;
+}
+
+.letter-heading .subtitle {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.letter-heading h2 {
+    color: var(--white);
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    margin: 15px 0;
+}
+
+.letter-heading > p:last-child {
+    color: var(--soft-white);
+    font-size: 14px;
+}
+
+.letter-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    perspective: 900px;
+}
+
+/* SOBRE */
+
+.envelope {
+    position: relative;
+    width: 280px;
+    height: 185px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    isolation: isolate;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #d8c49a;
+    border-radius: 5px;
+    z-index: 1;
+}
+
+.letter-paper {
+    position: absolute;
+    width: 235px;
+    height: 155px;
+    left: 22px;
+    bottom: 12px;
+    background: #f8f2e5;
+    color: #263047;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    box-shadow: 0 0 12px #00000022;
+}
+
+.letter-paper span {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #9b8050;
+}
+
+.letter-paper p {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    background: #c6ad7d;
+    clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+    border-radius: 5px;
+    z-index: 3;
+}
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+    background: #e1cea6;
+    clip-path: polygon(0 0, 100% 0, 50% 62%);
+    transform-origin: top center;
+    z-index: 4;
+}
+
+.envelope-heart {
+    position: absolute;
+    left: 50%;
+    top: 57%;
+    transform: translate(-50%, -50%);
+    color: #8e554e;
+    font-size: 32px;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.envelope-hint {
+    margin-top: 30px;
+    color: #c9cbd5;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* ADAPTACION PARA CELULARES */
+
+@media (max-width: 500px) {
+    .letter-section {
+        min-height: 580px;
+        padding: 75px 15px;
+    }
+
+    .letter-heading h2 {
+        font-size: 30px;
+    }
+
+    .envelope {
+        transform: scale(.9);
+    }
+}
+
+
+/* =========================
+   ANIMACION DEL SOBRE
+========================= */
+
+.envelope {
+    transition: transform .4s ease;
+}
+
+.envelope:hover {
+    transform: translateY(-6px);
+}
+
+.envelope-flap {
+    transition: transform .8s ease, z-index 0s .4s;
+}
+
+.letter-paper {
+    transition: transform 1s ease;
+}
+
+/* SOBRE ABIERTO */
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 0;
+}
+
+.envelope.open .letter-paper {
+    transform: translateY(-125px);
+}
+
+.envelope.open .envelope-heart {
+    opacity: 0;
+    transition: opacity .3s ease;
+}
+
+.envelope.open {
+    cursor: default;
+}
+
+/* MOVIMIENTO SUAVE DE LA CARTA */
+
+@media (prefers-reduced-motion: reduce) {
+    .envelope,
+    .envelope-flap,
+    .letter-paper,
+    .envelope-heart {
+        transition: none !important;
+    }
+}
+
+
+/* =========================
+   CARTA COMPLETA
+========================= */
+
+.full-letter-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(3, 7, 17, .88);
+}
+
+.full-letter-overlay[hidden] {
+    display: none;
+}
+
+.full-letter {
+    position: relative;
+    width: 100%;
+    max-width: 760px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 65px 75px;
+    background: #f8f2e5;
+    color: #303044;
+    border: 1px solid #d8b96c;
+    border-radius: 5px;
+    box-shadow: 0 15px 60px #0008;
+}
+
+.letter-close {
+    position: absolute;
+    top: 15px;
+    right: 22px;
+    border: none;
+    background: transparent;
+    color: #74664e;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.full-letter-subtitle {
+    color: #a28a5c;
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.full-letter h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.full-letter-divider {
+    width: 65px;
+    height: 1px;
+    background: #c5a96d;
+    margin: 25px auto 40px;
+}
+
+.full-letter-content {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.9;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.full-letter-content p {
+    margin-bottom: 25px;
+    white-space: pre-wrap;
+}
+
+.full-letter-signature {
+    margin-top: 45px;
+    text-align: right;
+    color: #92784c;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .full-letter {
+        padding: 55px 25px;
+        max-height: 88vh;
+    }
+
+    .full-letter h2 {
+        font-size: 27px;
+    }
+
+    .full-letter-content {
+        font-size: 16px;
+    }
+}
+
+/* ===== SECCIÓN MUSICAL ===== */
+
+.music-section {
+    padding: 100px 20px;
+    background: #101a2b;
+    text-align: center;
+}
+
+.music-heading {
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.music-heading h2 {
+    color: #f3eadb;
+    font-size: 2.2rem;
+    margin: 15px 0;
+}
+
+.music-heading p:not(.subtitle) {
+    color: #b9c0cc;
+    line-height: 1.8;
+}
+
+.music-player {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(198, 167, 107, 0.35);
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.music-player iframe {
+    display: block;
+    width: 100%;
+    height: 380px;
+    border: none;
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    .music-section {
+        padding: 70px 16px;
+    }
+
+    .music-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .music-player iframe {
+        height: 300px;
+    }
+}
