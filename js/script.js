@@ -213,6 +213,7 @@ const youtubePlayer = document.getElementById("youtubePlayer");
 const currentSong = document.getElementById("currentSong");
 const currentArtist = document.getElementById("currentArtist");
 
+
 function loadSong(index) {
     const song = songs[index];
 
@@ -224,8 +225,15 @@ function loadSong(index) {
 
     document.querySelectorAll(".song-item").forEach((item, i) => {
         item.classList.toggle("active", i === index);
+
+        const number = item.querySelector(".song-number");
+
+        number.textContent = i === index
+            ? "♫"
+            : String(i + 1).padStart(2, "0");
     });
 }
+
 
 songs.forEach((song, index) => {
     const button = document.createElement("button");
@@ -250,4 +258,9 @@ songs.forEach((song, index) => {
 currentSong.textContent = songs[0].title;
 currentArtist.textContent = songs[0].artist;
 
-document.querySelector(".song-item")?.classList.add("active");
+const firstSong = document.querySelector(".song-item");
+
+if (firstSong) {
+    firstSong.classList.add("active");
+    firstSong.querySelector(".song-number").textContent = "♫";
+}
