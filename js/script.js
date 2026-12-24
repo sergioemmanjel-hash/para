@@ -152,60 +152,51 @@ const songs = [
         id: "VAWNLYGORew"
     },
     {
+        title: "Golden Hour",
+        artist: "JVKE",
+        id: "uV_5eEvamoQ"
+    },
+    {
         title: "Die For You",
         artist: "The Weeknd",
         id: "SvizVoNjv7A"
     },
     {
-        title: "I Feel It Coming",
-        artist: "The Weeknd ft. Daft Punk",
-        id: "q62d2-Ctz7g"
+        title: "Sunflower",
+        artist: "Post Malone - Swae Lee",
+        id: "4-4oG6akAjE"
     },
     {
-        title: "Seguro Te Pierdo",
-        artist: "Serge y KID FLEX",
-        id: "PijtKKDElFw"
-    },
-    {
-        title: "Por Ti",
-        artist: "3AM",
-        id: "tKzIltxndOs"
-    },
-    {
-        title: "Baby Queen",
+        title: "On Melancholy Hill",
         artist: "Gorillaz",
-        id: "jJe7EeE9SD0"
+        id: "FEz8wJD0T2s"
     },
     {
-        title: "Smell Like Cherry",
-        artist: "Alex Vas",
-        id: "xZ8F5OAMcaM"
+        title: "Adore You",
+        artist: "Harry styles",
+        id: "x3K_G2ITu4Q"
     },
     {
-        title: "Angel",
-        artist: "Damiano David",
-        id: "2NLep_N-J8M"
+        title: "El libro de la vida - Te Amo y Mas",
+        artist: "Diego Luna",
+        id: "p_1Osm5xE5Y"
     },
     {
-        title: "Too Sweet",
-        artist: "Hozier",
-        id: "CIuyuK349Lw"
+        title: "Dream A Little Dream Of Me",
+        artist: "Anne Reburn",
+        id: "7JZ4AkVJ69Y"
     },
     {
-        title: "The First Time",
-        artist: "Damiano David",
-        id: "W_4u-ewcvSA"
+        title: "Until I Found You",
+        artist: "Stephen Sanchez",
+        id: "zmuzgu__MNs"
     },
     {
-        title: "Birds",
-        artist: "Imagine Dragons",
-        id: "bNS2NmBQ4Gc"
+        title: "Rewrite the stars",
+        artist: "Anne Marie Ft. James Arthur",
+        id: "H1y57qazJ9Y"
     },
-    {
-        title: "Circles",
-        artist: "Post Malone",
-        id: "sD9UX5_GiUc"
-    }
+
 ];
 
 const songList = document.getElementById("songList");
